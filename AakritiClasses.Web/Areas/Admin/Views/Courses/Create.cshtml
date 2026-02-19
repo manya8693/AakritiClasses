@@ -1,0 +1,15 @@
+﻿@using AakritiClasses.Core.Entities
+@model Course
+@{
+    Layout = "_AdminLayout";
+}
+
+<h2>Add Course</h2>
+
+<form asp-action="Create" method="post">
+    <input asp-for="ClassGroup" class="form-control mb-2" placeholder="Class Group" />
+    <input asp-for="Subject" class="form-control mb-2" placeholder="Subject" />
+    <textarea asp-for="FocusAreas" class="form-control mb-2"></textarea>
+    <textarea asp-for="TeachingMethod" class="form-control mb-2"></textarea>
+    <button class="btn btn-success">Save</button>
+</form>
